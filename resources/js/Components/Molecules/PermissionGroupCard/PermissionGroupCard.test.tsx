@@ -33,15 +33,16 @@ const renderCard = (props = {}) =>
     );
 
 describe('PermissionGroupCard', () => {
-    test('the header wraps instead of clipping its bar and the all / none buttons', () => {
+    test('in a narrow card the bar and the all / none buttons sit on their own line under the title', () => {
         renderCard();
 
-        const header = screen.getByRole('button', { name: /Projects/ });
-        expect(header).toHaveClass('flex-wrap');
+        const controls =
+            screen.getByTestId('ratio-bar').parentElement!.parentElement!;
+        expect(controls).toHaveClass('order-3', 'w-full', '@md:order-2');
         expect(screen.getByText('Projects')).toHaveClass('truncate');
         expect(screen.getByText('All').parentElement).toHaveClass(
             'whitespace-nowrap',
-            'text-[11px]',
+            'shrink-0',
         );
     });
 
