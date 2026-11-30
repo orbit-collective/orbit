@@ -66,6 +66,7 @@ import Container from 'lucide-react/icons/container';
 import Copy from 'lucide-react/icons/copy';
 import CornerLeftUp from 'lucide-react/icons/corner-left-up';
 import Crown from 'lucide-react/icons/crown';
+import Database from 'lucide-react/icons/database';
 import Delete from 'lucide-react/icons/delete';
 import Download from 'lucide-react/icons/download';
 import Ellipsis from 'lucide-react/icons/ellipsis';
@@ -74,7 +75,10 @@ import ExternalLink from 'lucide-react/icons/external-link';
 import Eye from 'lucide-react/icons/eye';
 import EyeOff from 'lucide-react/icons/eye-off';
 import File from 'lucide-react/icons/file';
+import FileBraces from 'lucide-react/icons/file-braces';
+import FileSpreadsheet from 'lucide-react/icons/file-spreadsheet';
 import FileText from 'lucide-react/icons/file-text';
+import FileUp from 'lucide-react/icons/file-up';
 import Flag from 'lucide-react/icons/flag';
 import Flame from 'lucide-react/icons/flame';
 import FlaskConical from 'lucide-react/icons/flask-conical';
@@ -218,6 +222,7 @@ import TriangleExclamationPoint from 'lucide-react/icons/triangle-exclamation-po
 import Turtle from 'lucide-react/icons/turtle';
 import Type from 'lucide-react/icons/type';
 import Unlink from 'lucide-react/icons/unlink';
+import Upload from 'lucide-react/icons/upload';
 import User from 'lucide-react/icons/user';
 import UserCheck from 'lucide-react/icons/user-check';
 import UserMinus from 'lucide-react/icons/user-minus';
@@ -461,6 +466,11 @@ export const iconRegistry: Record<string, LucideIcon> = {
     TrendingUp,
     TriangleExclamationPoint,
     Turtle,
+    Upload,
+    FileSpreadsheet,
+    FileUp,
+    Database,
+    FileBraces,
     Type,
     Unlink,
     User,
