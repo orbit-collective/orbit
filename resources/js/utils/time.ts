@@ -91,3 +91,12 @@ export const localizedWeekday = (
         weekday: 'short',
     });
 };
+
+/** A local date as "YYYY-MM-DD" (not UTC, so late evening does not become tomorrow). */
+export function formatDateKey(date: Date): string {
+    return [
+        date.getFullYear(),
+        String(date.getMonth() + 1).padStart(2, '0'),
+        String(date.getDate()).padStart(2, '0'),
+    ].join('-');
+}
