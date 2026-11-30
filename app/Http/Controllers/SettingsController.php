@@ -17,6 +17,7 @@ use App\Services\Automation\AutomationRuleService;
 use App\Services\DeveloperPortal\DeveloperPortalService;
 use App\Services\DeveloperPortal\DockerContainerService;
 use App\Services\DeveloperPortal\ErrorLogService;
+use App\Services\Export\ExportService;
 use App\Services\Integrations\Github\GithubIntegrationService;
 use App\Services\Integrations\Jira\JiraIntegrationService;
 use App\Services\IssueTypeService;
@@ -68,6 +69,7 @@ class SettingsController extends Controller
         protected DeveloperPortalService $developerPortalService,
         protected DockerContainerService $dockerContainerService,
         protected ErrorLogService $errorLogService,
+        protected ExportService $exportService,
     ) {}
 
     public function preferences(Request $request): Response
@@ -90,6 +92,27 @@ class SettingsController extends Controller
             'projects' => $this->projects($request),
             'notificationSettings' => $this->notificationSettingService->getAllSettings($request->user()->id),
             'notificationRetention' => $this->notificationRetentionService->getSettings($request->user()->id),
+        ]);
+    }
+
+    /**
+     * Import & export: how much each dataset holds, the projects a whole
+     * dataset can be exported from, and the projects the person may import
+     * issues into (those whose role lets them create issues).
+     */
+    public function export(Request $request): Response
+    {
+        $user = $request->user();
+        $projects = $this->projects($request);
+
+        return Inertia::render('Settings/Export', [
+            'projects' => $projects,
+            'exportCounts' => $this->exportService->counts($user),
+            'exportProjects' => $this->exportService->exportableProjects($user),
+            'importProjects' => $projects
+                ->filter(fn (Project $project) => $project->hasPermission($user, PermissionEnum::ISSUES_CREATE))
+                ->map(fn (Project $project) => ['id' => $project->id, 'name' => $project->name, 'color' => $project->color])
+                ->values(),
         ]);
     }
 
