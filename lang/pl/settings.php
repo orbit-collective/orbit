@@ -21,8 +21,8 @@ return [
             'description' => 'Przeglądaj uwierzytelnianie, sesje i kontrolę dostępu.',
         ],
         'export' => [
-            'label' => 'Eksport',
-            'description' => 'Przygotuj i pobierz eksporty danych swojego konta.',
+            'label' => 'Import i eksport',
+            'description' => 'Eksportuj swoje dane i importuj zgłoszenia z plików CSV lub JSON.',
         ],
         'labels' => [
             'label' => 'Etykiety',

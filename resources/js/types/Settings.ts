@@ -85,7 +85,7 @@ export const SETTINGS_TABS: SettingsTab[] = [
         icon: 'Download',
         section: 'account',
         description: 'settings.tabs.export.description',
-        enabled: false,
+        enabled: true,
     },
     {
         id: 'labels',
