@@ -1,0 +1,36 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'failed' => 'The file could not be imported.',
+    'messages' => 'Import messages',
+    'row' => 'Row :row:',
+    'no_projects' => 'You do not have a project where you can create issues.',
+    'steps' => 'Import steps',
+    'step_choose' => 'Choose a file',
+    'step_review' => 'Review',
+    'step_done' => 'Done',
+    'project' => 'Import into',
+    'template' => 'Download a CSV template',
+    'file' => 'Issues file',
+    'remove' => 'Remove the file',
+    'reading' => 'Reading the file',
+    'details' => 'Details (:count)',
+    'no_title' => '(no title)',
+    'more_rows' => '…and :count more rows.',
+    'truncated' => 'Only the first 1000 rows are read.',
+    'summary' => ':count issues will be created in :project',
+    'cancel' => 'Cancel',
+    'import' => 'Import :count',
+    'importing' => 'Importing…',
+    'done_caption' => 'issues imported into :project',
+    'done_failed' => ':count could not be imported.',
+    'open_project' => 'Open project',
+    'import_another' => 'Import another file',
+    'column_title' => 'Title',
+    'column_type' => 'Type',
+    'column_status' => 'Status',
+    'column_priority' => 'Priority',
+    'column_assignee' => 'Assignee',
+];
