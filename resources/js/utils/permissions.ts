@@ -99,6 +99,22 @@ const PERMISSION_META: Record<string, PermissionMeta> = {
         description:
             'Close or reopen pull requests and link issues to them from the Development view.',
     },
+    'projects.labels.view': {
+        label: 'View labels',
+        description: "See the project's label list.",
+    },
+    'projects.labels.create': {
+        label: 'Create labels',
+        description: 'Add labels to the project.',
+    },
+    'projects.labels.update': {
+        label: 'Edit labels',
+        description: 'Rename or recolor labels.',
+    },
+    'projects.labels.delete': {
+        label: 'Delete labels',
+        description: 'Remove labels from the project.',
+    },
     'projects.priorities.view': {
         label: 'View priorities',
         description: "See the project's priority scale.",

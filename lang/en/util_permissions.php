@@ -91,6 +91,22 @@ return [
         'label' => 'Manage development',
         'description' => 'Close or reopen pull requests and link issues to them from the Development view.',
     ],
+    'projects_labels_view' => [
+        'label' => 'View labels',
+        'description' => 'See the project\'s label list.',
+    ],
+    'projects_labels_create' => [
+        'label' => 'Create labels',
+        'description' => 'Add labels to the project.',
+    ],
+    'projects_labels_update' => [
+        'label' => 'Edit labels',
+        'description' => 'Rename or recolor labels.',
+    ],
+    'projects_labels_delete' => [
+        'label' => 'Delete labels',
+        'description' => 'Remove labels from the project.',
+    ],
     'projects_priorities_view' => [
         'label' => 'View priorities',
         'description' => 'See the project\'s priority scale.',
@@ -190,6 +206,7 @@ return [
         'integrations' => 'Integrations',
         'automation' => 'Automation',
         'github' => 'GitHub',
+        'labels' => 'Labels',
         'priorities' => 'Priorities',
         'issue_types' => 'Issue Types',
         'portal' => 'Portal',

@@ -91,6 +91,22 @@ return [
         'label' => 'Zarządzanie widokiem Rozwój',
         'description' => 'Zamykanie i ponowne otwieranie pull requestów oraz łączenie z nimi zgłoszeń z widoku Rozwój.',
     ],
+    'projects_labels_view' => [
+        'label' => 'Wyświetlanie etykiet',
+        'description' => 'Podgląd listy etykiet projektu.',
+    ],
+    'projects_labels_create' => [
+        'label' => 'Tworzenie etykiet',
+        'description' => 'Dodawanie etykiet do projektu.',
+    ],
+    'projects_labels_update' => [
+        'label' => 'Edycja etykiet',
+        'description' => 'Zmiana nazwy lub koloru etykiet.',
+    ],
+    'projects_labels_delete' => [
+        'label' => 'Usuwanie etykiet',
+        'description' => 'Usuwanie etykiet z projektu.',
+    ],
     'projects_priorities_view' => [
         'label' => 'Wyświetlanie priorytetów',
         'description' => 'Podgląd skali priorytetów projektu.',
@@ -190,6 +206,7 @@ return [
         'integrations' => 'Integracje',
         'automation' => 'Automatyzacja',
         'github' => 'GitHub',
+        'labels' => 'Etykiety',
         'priorities' => 'Priorytety',
         'issue_types' => 'Typy zgłoszeń',
         'portal' => 'Portal',
