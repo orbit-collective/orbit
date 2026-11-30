@@ -1,5 +1,7 @@
 # Włącz placeholder zakładkę na żywo
 
+> **Uwaga:** opisana tu zakładka Export jest już aktywna, przebudowana jako zakładka Import i eksport (zob. [`../import-export/`](../import-export/README.md)). Przewodnik zostaje jako ogólny przepis na włączanie dowolnej zakładki-szkieletu.
+
 Przećwiczony przykład: zamiana **Export** (sekcja Account) z nieosiągalnego elementu nawigacji w prawdziwą zakładkę. Jej komponent, `AccountSettingsExportTab.tsx`, już istnieje i już renderuje pełne UI (dwie karty eksportu, wiersz usunięcia konta) — po prostu nigdy nie jest osiągalny, ponieważ jego wpis w rejestrze to `enabled: false` i nie ma trasy. To ten sam kształt "UI już istnieje, po prostu spraw, żeby był prawdziwy", jaki pokrywa [`../integrations/01-add-a-new-integration.md`](../integrations/01-add-a-new-integration.md) dla integracji z katalogu — przejdź od razu do tego kroku poniżej, który faktycznie dotyczy placeholder zakładki, nad którą pracujesz, jeśli jest dalej niż Export.
 
 ## Krok 1 — Przełącz flagę
