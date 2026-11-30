@@ -103,7 +103,7 @@ const UserAvatar: React.FC<UserAvatarProps> = ({ userId, ...avatarProps }) => {
         <>
             <span
                 ref={wrapperRef}
-                className="inline-flex shrink-0"
+                className="inline-flex shrink-0 align-middle"
                 onMouseEnter={() => void show()}
                 onMouseLeave={hide}
             >
