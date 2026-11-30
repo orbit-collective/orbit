@@ -6,6 +6,21 @@ import {
 } from './permissions';
 
 describe('permissions', () => {
+    test('every label permission has a proper label and description', () => {
+        for (const action of ['view', 'create', 'update', 'delete']) {
+            const permission = {
+                id: 1,
+                key: `projects.labels.${action}`,
+                group: 'projects',
+            };
+
+            // Without metadata the label degrades to a bare "Create" / "View".
+            expect(getPermissionLabel(permission)).toMatch(/ labels$/);
+            expect(getPermissionDescription(permission)).not.toBe('');
+        }
+        expect(getPermissionSection('projects.labels.view')).toBe('Labels');
+    });
+
     test('returns a proper label and description for issue type permissions', () => {
         const permission = {
             id: 1,
