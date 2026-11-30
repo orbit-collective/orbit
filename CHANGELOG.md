@@ -1,5 +1,35 @@
 # Changelog
 
+## [0.17.0](https://github.com/orbit-collective/orbit/compare/v0.16.0...v0.17.0) (2026-11-30)
+
+
+### Features
+
+* **export:** query user data for exports ([e162a71](https://github.com/orbit-collective/orbit/commit/e162a71391325568a9c2de8fe885d34d64456695))
+* **export:** stream datasets as csv and json ([507b321](https://github.com/orbit-collective/orbit/commit/507b3213fbb7f87c50ad5733564261570996bcb6))
+* **import:** import issues from csv and json files ([e40fe19](https://github.com/orbit-collective/orbit/commit/e40fe19b94ee77dcb6d2ea7e53008cf5c3841809))
+* **settings:** enable the import and export tab ([f0ed424](https://github.com/orbit-collective/orbit/commit/f0ed424b086613160aafc19f377939a444ef56cc))
+* **settings:** route import and export endpoints ([d457744](https://github.com/orbit-collective/orbit/commit/d4577447a8c237baff438a37b973643e7184a28e))
+* **ui:** add AutoHeight atom and export icons ([afe6490](https://github.com/orbit-collective/orbit/commit/afe649051e5de4986f6017d37b8c9efb8d5db8ce))
+* **ui:** add choice chips and date range picker ([5fe80ee](https://github.com/orbit-collective/orbit/commit/5fe80eec7470ea7fd6f9d56f9a7dde24488d9995))
+* **ui:** add download button and archive stack ([31aad33](https://github.com/orbit-collective/orbit/commit/31aad335bd7e7d8208b1c9ca35d438162a720850))
+* **ui:** add export button to activity feeds ([3538411](https://github.com/orbit-collective/orbit/commit/35384119827eba01de32eaa21fd27704f2f3021f))
+* **ui:** add export data row ([d55f31b](https://github.com/orbit-collective/orbit/commit/d55f31bdded425ec49696418e54843cc8ede5515))
+* **ui:** add export download helpers and hook ([eb373ce](https://github.com/orbit-collective/orbit/commit/eb373ce976c696904c4a175575f36f2f5bdfa5ce))
+* **ui:** add import dropzone and column guide ([06c50f8](https://github.com/orbit-collective/orbit/commit/06c50f8a84c76d97adfa2fee501f250c75521b02))
+* **ui:** add import stepper, review bar and success ([719641e](https://github.com/orbit-collective/orbit/commit/719641ef8488db2fd35026ee7fa3f2adab482592))
+* **ui:** add issue import panel ([dd7d43d](https://github.com/orbit-collective/orbit/commit/dd7d43ddfff4e7689198fbaa7513aae8a4b01e42))
+
+
+### Bug Fixes
+
+* **automation:** truncate long rule names ([f4453cb](https://github.com/orbit-collective/orbit/commit/f4453cb1afd20690df4d8759a94dfcdb965e6d2a))
+* **roles:** lay out group headers in two lines when narrow ([328665a](https://github.com/orbit-collective/orbit/commit/328665aedac9b5959055b2b94253b4797ba6a566))
+* **roles:** translate label permissions ([cd7b808](https://github.com/orbit-collective/orbit/commit/cd7b808c4beca4adf379fd47ece214d4fda4e544))
+* **roles:** wrap permission group headers ([ff3cf9c](https://github.com/orbit-collective/orbit/commit/ff3cf9c0bdb3b488edfc3b3d632d45adf51a4cba))
+* **ui:** keep avatar rings round ([5fd2344](https://github.com/orbit-collective/orbit/commit/5fd23449e8668b595a5ec73f1e80f6d3ac291193))
+* **ui:** stop toggle switches from shrinking ([180bf27](https://github.com/orbit-collective/orbit/commit/180bf27af6333963379cce384e185da29e16508a))
+
 ## [0.16.0](https://github.com/orbit-collective/orbit/compare/v0.15.4...v0.16.0) (2026-11-17)
 
 
