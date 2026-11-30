@@ -17,7 +17,7 @@ export default function TeamAvatarStack({ members }: TeamAvatarStackProps) {
                 {visible.map((member) => (
                     <div
                         key={member.id}
-                        className="rounded-full ring-2 ring-(--surface-color)"
+                        className="flex rounded-full ring-2 ring-(--surface-color)"
                     >
                         <UserAvatar
                             userId={member.id}

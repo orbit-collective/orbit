@@ -25,6 +25,17 @@ const deferred = () => {
     return { promise, resolve };
 };
 
+describe('UserAvatar layout', () => {
+    test('sits on the middle of the line, so a block parent gets no baseline gap under it', () => {
+        const { container } = render(<UserAvatar userId={1} initials="A" />);
+
+        expect(container.firstElementChild).toHaveClass(
+            'inline-flex',
+            'align-middle',
+        );
+    });
+});
+
 beforeEach(() => {
     mockAxios.get.mockReset();
     globalThis.route = vi.fn(
