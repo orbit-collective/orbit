@@ -32,6 +32,7 @@ documentation/
     content-moderation/      <- angielskie tłumaczenie każdego przewodnika poniżej
     project-invitations/     <- angielskie tłumaczenie każdego przewodnika poniżej
     activity-log/            <- angielskie tłumaczenie każdego przewodnika poniżej
+    import-export/           <- angielskie tłumaczenie każdego przewodnika poniżej
     saved-filters/           <- angielskie tłumaczenie każdego przewodnika poniżej
     dropdowns/               <- angielskie tłumaczenie każdego przewodnika poniżej
     labels/                  <- angielskie tłumaczenie każdego przewodnika poniżej
@@ -119,6 +120,10 @@ documentation/
       README.md              <- indeks tej kategorii
       01-log-a-new-kind-of-activity.md
       02-surface-the-activity-log-in-the-ui.md
+    import-export/
+      README.md              <- indeks tej kategorii
+      01-add-an-export-dataset.md
+      02-extend-the-issue-import.md
     saved-filters/
       README.md              <- indeks tej kategorii
       01-extract-the-service-layer.md
@@ -206,6 +211,7 @@ Zawsze, gdy budujesz coś **naprawdę nowego** — nowy podsystem, nowy rodzaj r
 Małe, jednorazowe zmiany w istniejącym kodzie nie wymagają nowego przewodnika — dokumentuj tylko faktycznie nowy punkt rozszerzenia, gdy już istnieje, żeby następna osoba (albo kolejna sesja) nie musiała odtwarzać go z diffa.
 
 Przewodniki muszą:
+
 - Być plikami `.md`.
 - Być faktycznie krok po kroku (numerowane kroki, w kolejności, w jakiej naprawdę byś je wykonywał).
 - Zawierać pełny, działający kod — nie fragmenty z lukami `// ...` — skopiowany z (lub napisany dokładnie w stylu) prawdziwych plików w tym repo, z ich prawdziwymi ścieżkami.

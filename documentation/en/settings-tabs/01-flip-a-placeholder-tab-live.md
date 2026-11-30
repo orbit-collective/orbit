@@ -1,5 +1,7 @@
 # Flip a placeholder tab live
 
+> **Note:** the Export tab described below is live now, rebuilt as the Import & Export tab (see [`../import-export/`](../import-export/README.md)). This guide stays as the generic recipe for flipping any placeholder tab on.
+
 Worked example: turning **Export** (Account section) from an
 unreachable nav item into a real tab. Its component,
 `AccountSettingsExportTab.tsx`, already exists and already renders a

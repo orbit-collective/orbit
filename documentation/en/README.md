@@ -93,6 +93,10 @@ documentation/
       README.md              <- index for this category
       01-log-a-new-kind-of-activity.md
       02-surface-the-activity-log-in-the-ui.md
+    import-export/
+      README.md              <- index for this category
+      01-add-an-export-dataset.md
+      02-extend-the-issue-import.md
     saved-filters/
       README.md              <- index for this category
       01-extract-the-service-layer.md
@@ -192,6 +196,7 @@ documentation/
     content-moderation/      <- Polish translation of every guide above
     project-invitations/     <- Polish translation of every guide above
     activity-log/            <- Polish translation of every guide above
+    import-export/           <- Polish translation of every guide above
     saved-filters/           <- Polish translation of every guide above
     dropdowns/               <- Polish translation of every guide above
     labels/                  <- Polish translation of every guide above
@@ -222,6 +227,7 @@ person (or the next session) doesn't have to reverse-engineer it from
 the diff.
 
 Guides must:
+
 - Be `.md` files.
 - Be actually step-by-step (numbered steps, in the order you'd really
   do them).
