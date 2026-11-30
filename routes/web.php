@@ -8,8 +8,10 @@ use App\Http\Controllers\DashboardController;
 use App\Http\Controllers\DashboardLayoutController;
 use App\Http\Controllers\DashboardSavedLayoutController;
 use App\Http\Controllers\DeveloperPortalController;
+use App\Http\Controllers\ExportController;
 use App\Http\Controllers\GithubDevelopmentController;
 use App\Http\Controllers\GithubIntegrationController;
+use App\Http\Controllers\ImportController;
 use App\Http\Controllers\IssueController;
 use App\Http\Controllers\IssueGithubDevelopmentController;
 use App\Http\Controllers\IssueTypeController;
@@ -145,6 +147,16 @@ Route::middleware('auth')->group(function () {
     Route::post('/notifications/{notification}', [NotificationController::class, 'update'])->name('notifications.update');
     Route::post('/onboarding/complete', [UserController::class, 'completeOnboarding'])->name('onboarding.complete');
     Route::post('/onboarding/project/complete', [UserController::class, 'completeProjectOnboarding'])->name('onboarding.project.complete');
+    // Data exports are downloads, not pages: plain GETs that stream a file.
+    Route::get('/export/{dataset}', [ExportController::class, 'show'])
+        ->middleware('throttle:30,1')
+        ->name('export.show');
+    Route::post('/import/issues/preview', [ImportController::class, 'preview'])
+        ->middleware('throttle:30,1')
+        ->name('import.issues.preview');
+    Route::post('/import/issues', [ImportController::class, 'store'])
+        ->middleware('throttle:10,1')
+        ->name('import.issues.store');
     // Each settings tab is its own page so a request only loads that tab's
     // data; `/settings` itself just lands on the default tab.
     Route::get('/settings', fn () => redirect()->route('settings.preferences'))->name('settings');
@@ -152,6 +164,7 @@ Route::middleware('auth')->group(function () {
     Route::get('/settings/profile', [SettingsController::class, 'profile'])->name('settings.profile');
     Route::get('/settings/notifications', [SettingsController::class, 'notifications'])->name('settings.notifications');
     Route::get('/settings/security-access', [SettingsController::class, 'securityAccess'])->name('settings.security-access');
+    Route::get('/settings/export', [SettingsController::class, 'export'])->name('settings.export');
     Route::get('/settings/labels', [SettingsController::class, 'labels'])->name('settings.labels');
     Route::get('/settings/priorities', [SettingsController::class, 'priorities'])->name('settings.priorities');
     Route::get('/settings/issue-types', [SettingsController::class, 'issueTypes'])->name('settings.issue-types');
