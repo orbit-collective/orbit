@@ -1,0 +1,36 @@
+<?php
+
+declare(strict_types=1);
+
+return [
+    'failed' => 'Nie udało się zaimportować pliku.',
+    'messages' => 'Komunikaty importu',
+    'row' => 'Wiersz :row:',
+    'no_projects' => 'Nie masz projektu, w którym możesz tworzyć zgłoszenia.',
+    'steps' => 'Kroki importu',
+    'step_choose' => 'Wybierz plik',
+    'step_review' => 'Przegląd',
+    'step_done' => 'Gotowe',
+    'project' => 'Importuj do',
+    'template' => 'Pobierz szablon CSV',
+    'file' => 'Plik ze zgłoszeniami',
+    'remove' => 'Usuń plik',
+    'reading' => 'Wczytywanie pliku',
+    'details' => 'Szczegóły (:count)',
+    'no_title' => '(brak tytułu)',
+    'more_rows' => '…i jeszcze :count wierszy.',
+    'truncated' => 'Wczytano tylko pierwsze 1000 wierszy.',
+    'summary' => 'Zgłoszeń do utworzenia w projekcie :project: :count',
+    'cancel' => 'Anuluj',
+    'import' => 'Importuj :count',
+    'importing' => 'Importowanie…',
+    'done_caption' => 'zgłoszeń zaimportowano do projektu :project',
+    'done_failed' => 'Nie udało się zaimportować: :count.',
+    'open_project' => 'Otwórz projekt',
+    'import_another' => 'Importuj kolejny plik',
+    'column_title' => 'Tytuł',
+    'column_type' => 'Typ',
+    'column_status' => 'Status',
+    'column_priority' => 'Priorytet',
+    'column_assignee' => 'Przypisany',
+];
