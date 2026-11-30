@@ -109,6 +109,11 @@ describe('WorkspaceSettingsAutomationTab', () => {
         });
 
         expect(screen.getByText('Merge to done')).toBeInTheDocument();
+        // A long name is cut with an ellipsis inside the row, and readable in full on hover.
+        const row = screen.getByRole('button', { name: /Merge to done/ });
+        expect(row).toHaveAttribute('title', 'Merge to done');
+        expect(row).toHaveClass('w-full', 'min-w-0');
+        expect(screen.getByText('Merge to done')).toHaveClass('truncate');
         expect(
             screen.getByText(
                 'Select a rule, or create a new one, to see its flow.',
