@@ -62,9 +62,9 @@ export default function PermissionGroupCard({
             <button
                 type="button"
                 onClick={() => setExpanded((prev) => !prev)}
-                className="flex w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-(--bg-light-color-hover)"
+                className="flex w-full flex-wrap items-center justify-between gap-x-3 gap-y-2 px-4 py-3 text-left transition-colors hover:bg-(--bg-light-color-hover)"
             >
-                <div className="flex items-center gap-2.5">
+                <div className="flex min-w-0 items-center gap-2.5">
                     <span
                         className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${
                             isComplete
@@ -74,10 +74,10 @@ export default function PermissionGroupCard({
                     >
                         <Icon name={icon} size={13} />
                     </span>
-                    <span className="text-sm font-semibold text-(--text-color)">
+                    <span className="truncate text-sm font-semibold text-(--text-color)">
                         {label}
                     </span>
-                    <span className="text-xs text-(--text-gray-color)">
+                    <span className="shrink-0 text-xs text-(--text-gray-color)">
                         <AnimatedNumber
                             value={enabledCount}
                             format={(n) =>
@@ -86,8 +86,8 @@ export default function PermissionGroupCard({
                         />
                     </span>
                 </div>
-                <div className="flex items-center gap-3">
-                    <div className="h-1.5 w-16 overflow-hidden rounded-full bg-(--bg-light-color)">
+                <div className="ml-auto flex items-center gap-3">
+                    <div className="h-1.5 w-16 shrink-0 overflow-hidden rounded-full bg-(--bg-light-color)">
                         <motion.div
                             data-testid="ratio-bar"
                             data-ratio={ratio}
@@ -102,7 +102,7 @@ export default function PermissionGroupCard({
                     </div>
                     {canEdit && (
                         <div
-                            className="flex items-center gap-2 text-[11px] font-medium"
+                            className="flex items-center gap-2 text-[11px] font-medium whitespace-nowrap"
                             onClick={(event) => event.stopPropagation()}
                         >
                             <button

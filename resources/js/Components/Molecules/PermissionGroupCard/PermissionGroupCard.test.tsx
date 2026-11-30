@@ -33,6 +33,18 @@ const renderCard = (props = {}) =>
     );
 
 describe('PermissionGroupCard', () => {
+    test('the header wraps instead of clipping its bar and the all / none buttons', () => {
+        renderCard();
+
+        const header = screen.getByRole('button', { name: /Projects/ });
+        expect(header).toHaveClass('flex-wrap');
+        expect(screen.getByText('Projects')).toHaveClass('truncate');
+        expect(screen.getByText('All').parentElement).toHaveClass(
+            'whitespace-nowrap',
+            'text-[11px]',
+        );
+    });
+
     test('shows how many permissions are on and fills the bar to that share', async () => {
         renderCard();
 
