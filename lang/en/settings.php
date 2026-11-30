@@ -21,8 +21,8 @@ return [
             'description' => 'Review authentication, sessions, and access controls.',
         ],
         'export' => [
-            'label' => 'Export',
-            'description' => 'Prepare and download your account-related data exports.',
+            'label' => 'Import & Export',
+            'description' => 'Export your data and import issues from CSV or JSON files.',
         ],
         'labels' => [
             'label' => 'Labels',
