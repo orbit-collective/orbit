@@ -4,6 +4,12 @@ import { describe, expect, test, vi } from 'vitest';
 import ToggleSwitch from './ToggleSwitch';
 
 describe('ToggleSwitch Component', () => {
+    test('never shrinks, so a long label beside it cannot squeeze it', () => {
+        render(<ToggleSwitch checked={false} onChange={() => {}} />);
+
+        expect(screen.getByRole('button')).toHaveClass('shrink-0');
+    });
+
     test('renders a button', () => {
         render(<ToggleSwitch checked={false} onChange={() => {}} />);
 

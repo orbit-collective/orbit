@@ -29,7 +29,7 @@ function ToggleSwitch({
             disabled={disabled}
             onClick={() => onChange(!checked)}
             className={cn(
-                'relative h-5 w-9 cursor-pointer rounded-full border-0 transition-colors duration-200 ease-in-out disabled:cursor-not-allowed disabled:opacity-50',
+                'relative h-5 w-9 shrink-0 cursor-pointer rounded-full border-0 transition-colors duration-200 ease-in-out disabled:cursor-not-allowed disabled:opacity-50',
                 FOCUS_RING,
                 checked ? 'bg-(--accent-color)' : 'bg-(--bg-light-color)',
             )}
