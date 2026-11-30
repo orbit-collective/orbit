@@ -12,6 +12,18 @@ import Show from './Show';
 
 const liveMocks = vi.hoisted(() => ({ useProjectLive: vi.fn() }));
 
+vi.mock(
+    '@/Components/Molecules/ActivityExportButton/ActivityExportButton',
+    () => ({
+        default: ({ projectId }: { projectId?: number }) => (
+            <button
+                data-testid="activity-export"
+                data-project={projectId ?? ''}
+            />
+        ),
+    }),
+);
+
 vi.mock('@/live/useProjectLive', () => ({
     useProjectLive: liveMocks.useProjectLive,
 }));
@@ -565,6 +577,11 @@ describe('Projects Show Page', () => {
             'activityPerPage',
         );
         expect(pagination).toHaveAttribute('data-default-per-page', '20');
+        // The export button is scoped to this project's activity.
+        expect(screen.getByTestId('activity-export')).toHaveAttribute(
+            'data-project',
+            String(project.id),
+        );
         // Page links must not remount Show, or the Activity view would reset to the default look.
         expect(pagination).toHaveAttribute('data-preserve-state', 'true');
         expect(screen.queryByTestId('filter-bar')).not.toBeInTheDocument();

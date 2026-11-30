@@ -1,5 +1,6 @@
 import { useLaravelReactI18n } from 'laravel-react-i18n';
 import { FC } from 'react';
+import ActivityExportButton from '@/Components/Molecules/ActivityExportButton/ActivityExportButton';
 import Pagination from '@/Components/Molecules/Pagination/Pagination';
 import ActivityLogs from '@/Components/Organisms/ActivityLogs/ActivityLogs';
 import { ActivityLogEntry } from '@/types/ActivityLog';
@@ -39,10 +40,11 @@ const ActivityFeedPanel: FC<ActivityFeedPanelProps> = ({
     return (
         <div className="flex h-full min-h-0 min-w-0 flex-1 flex-col overflow-hidden rounded-xl border border-solid border-(--border-color) bg-(--surface-color) p-4">
             {showHeader && (
-                <div className="mb-2">
+                <div className="mb-2 flex items-center justify-between gap-2">
                     <h3 className="text-xs font-semibold tracking-wider text-(--text-gray-color) uppercase">
                         {t('activity_feed_panel.title')}
                     </h3>
+                    <ActivityExportButton />
                 </div>
             )}
             <div
