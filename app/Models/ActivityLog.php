@@ -23,4 +23,14 @@ class ActivityLog extends Model
     {
         return $this->belongsTo(User::class);
     }
+
+    public function project(): BelongsTo
+    {
+        return $this->belongsTo(Project::class);
+    }
+
+    public function issue(): BelongsTo
+    {
+        return $this->belongsTo(Issue::class);
+    }
 }
