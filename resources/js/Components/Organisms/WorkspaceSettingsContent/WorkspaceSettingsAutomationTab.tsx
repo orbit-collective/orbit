@@ -643,7 +643,7 @@ export default function WorkspaceSettingsAutomationTab({
                 </SettingsPanel>
             ) : (
                 <div className="flex min-h-0 flex-1 flex-col overflow-hidden rounded-2xl border border-(--border-color) lg:flex-row">
-                    <div className="flex max-h-56 shrink-0 flex-col overflow-y-auto border-b border-(--border-color) lg:h-auto lg:max-h-none lg:w-64 lg:border-r lg:border-b-0">
+                    <div className="flex max-h-56 min-w-0 shrink-0 flex-col overflow-x-hidden overflow-y-auto border-b border-(--border-color) lg:h-auto lg:max-h-none lg:w-64 lg:border-r lg:border-b-0">
                         <div className="flex items-center justify-between gap-2 px-4 py-3.5">
                             <span className="text-xs font-semibold tracking-wide text-(--text-muted-color) uppercase">
                                 {t(
@@ -673,7 +673,7 @@ export default function WorkspaceSettingsAutomationTab({
                                 </p>
                             )}
 
-                        <div className="flex flex-col gap-1 px-2 pb-2">
+                        <div className="flex min-w-0 flex-col gap-1 px-2 pb-2">
                             {automationRules.map((rule, index) => {
                                 const meta = triggerMeta(rule.triggerType);
                                 return (
@@ -681,8 +681,9 @@ export default function WorkspaceSettingsAutomationTab({
                                         <button
                                             type="button"
                                             onClick={() => selectRule(rule)}
+                                            title={rule.name}
                                             className={cn(
-                                                'flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-colors',
+                                                'flex w-full min-w-0 items-center gap-2.5 rounded-lg px-2.5 py-2 text-left transition-colors',
                                                 selectedRuleId === rule.id
                                                     ? 'bg-(--bg-light-color)'
                                                     : 'hover:bg-(--bg-light-color)',
