@@ -3,6 +3,18 @@ import { describe, expect, test, vi } from 'vitest';
 import { makePaginated } from '@/tests/paginated';
 import ActivityFeedPanel from './ActivityFeedPanel';
 
+vi.mock(
+    '@/Components/Molecules/ActivityExportButton/ActivityExportButton',
+    () => ({
+        default: ({ projectId }: { projectId?: number }) => (
+            <button
+                data-testid="activity-export"
+                data-project={projectId ?? ''}
+            />
+        ),
+    }),
+);
+
 vi.mock('@/Components/Organisms/ActivityLogs/ActivityLogs', () => ({
     default: ({ logs, compact }: { logs: unknown[]; compact?: boolean }) => (
         <div
@@ -51,6 +63,22 @@ describe('ActivityFeedPanel', () => {
         expect(screen.getByTestId('pagination')).toHaveAttribute(
             'data-per-page',
             '10',
+        );
+    });
+
+    test("offers to export the user's own activity next to the title", () => {
+        render(
+            <ActivityFeedPanel
+                activityLogs={makePaginated([])}
+                users={[]}
+                issueTypes={[]}
+                queryParams={{}}
+            />,
+        );
+
+        expect(screen.getByTestId('activity-export')).toHaveAttribute(
+            'data-project',
+            '',
         );
     });
 

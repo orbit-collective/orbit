@@ -2,6 +2,7 @@ import { router } from '@inertiajs/react';
 import { motion } from 'framer-motion';
 import { useLaravelReactI18n } from 'laravel-react-i18n';
 import { useCallback, useEffect, useRef, useState } from 'react';
+import ActivityExportButton from '@/Components/Molecules/ActivityExportButton/ActivityExportButton';
 import Pagination from '@/Components/Molecules/Pagination/Pagination';
 import ActivityLogs from '@/Components/Organisms/ActivityLogs/ActivityLogs';
 import CalendarView from '@/Components/Organisms/CalendarView/CalendarView';
@@ -250,12 +251,15 @@ export default function Show({
                                         />
                                     ) : (
                                         <div className="mt-2 flex min-h-[400px] flex-col overflow-hidden rounded-xl border border-solid border-(--border-color) bg-(--surface-color) p-4 lg:col-span-2">
-                                            <div className="mb-2">
+                                            <div className="mb-2 flex items-center justify-between gap-2">
                                                 <h3 className="text-xs font-semibold tracking-wider text-(--text-gray-color) uppercase">
                                                     {t(
                                                         'activity_feed_panel.title',
                                                     )}
                                                 </h3>
+                                                <ActivityExportButton
+                                                    projectId={project.id}
+                                                />
                                             </div>
                                             <div
                                                 key={activityLogs.current_page}

@@ -36,6 +36,18 @@ const mocks = vi.hoisted(() => ({
     commands: new Map<string, { perform?: () => void }>(),
 }));
 
+vi.mock(
+    '@/Components/Molecules/ActivityExportButton/ActivityExportButton',
+    () => ({
+        default: ({ projectId }: { projectId?: number }) => (
+            <button
+                data-testid="activity-export"
+                data-project={projectId ?? ''}
+            />
+        ),
+    }),
+);
+
 vi.mock('@/live/reloadQueue', () => ({
     requestLiveReload: mocks.requestLiveReload,
 }));
